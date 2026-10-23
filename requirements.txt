@@ -1,0 +1,8 @@
+# Models, training, evaluation, data generation and plots. Tested with Python 3.11.11 and torch 2.4.1; a CPU is enough
+# (pip install torch==2.4.1 --index-url https://download.pytorch.org/whl/cpu).
+torch==2.4.1
+torchdiffeq==0.2.5
+numpy==2.0.1
+scipy==1.15.2
+scikit-learn==1.6.1
+matplotlib==3.10.0

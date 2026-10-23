@@ -1,0 +1,12 @@
+{
+ "model": "meta_hybrid_vae",
+ "seed": 1111,
+ "ckpt": "checkpoints/meta_hybrid_vae_s1111.pt",
+ "data": "data/data_test.pt",
+ "n": 5000,
+ "zp_mse": 1.0701442445757607,
+ "weak_mcc": 0.9439869769334918,
+ "strong_mcc": 0.9418967795087159,
+ "rec_mse": 0.08657811071559776,
+ "pred_mse": 0.7546496715621173
+}

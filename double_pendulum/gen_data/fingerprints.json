@@ -1,0 +1,107 @@
+{
+ "train": {
+  "x": {
+   "shape": [
+    20000,
+    80,
+    2
+   ],
+   "dtype": "float32",
+   "sha256": "32941c622f53058d6689daee45fa2bca3505914a70a4df681484b3607476d5ce"
+  },
+  "inits": {
+   "shape": [
+    20000,
+    2
+   ],
+   "dtype": "float32",
+   "sha256": "8842fc4dd0d9a50d7c9109968767247bf1b28c93ef55e48ca93702c0b7b8536e"
+  },
+  "param": {
+   "shape": [
+    20000,
+    4
+   ],
+   "dtype": "float32",
+   "sha256": "12c0d290068fce1ab211974285289f70b2d540d7dd80714fbca246b0d65019e3"
+  },
+  "label": {
+   "shape": [
+    20000,
+    1
+   ],
+   "dtype": "float64",
+   "sha256": "69bc43c5c2f4abacb4824892bc3db13235aef5af7630bae5f0d9451cdb64ef1d"
+  }
+ },
+ "valid": {
+  "x": {
+   "shape": [
+    5000,
+    80,
+    2
+   ],
+   "dtype": "float32",
+   "sha256": "13b3e62c5b1b49aa83d9743f404d0a3047398521a8e7015a04fd69c55fe4199b"
+  },
+  "inits": {
+   "shape": [
+    5000,
+    2
+   ],
+   "dtype": "float32",
+   "sha256": "55cc444a104fb53f6d6bb2aab3d35e6910c1c2ed90908b4934ca9c5196fde376"
+  },
+  "param": {
+   "shape": [
+    5000,
+    4
+   ],
+   "dtype": "float32",
+   "sha256": "1db5ed1fa84b3e7751b4c0a286f85e11e10605107419a4174050013c270dd803"
+  },
+  "label": {
+   "shape": [
+    5000,
+    1
+   ],
+   "dtype": "float64",
+   "sha256": "b9dc2fc508bf13e43e49fa59022b5734a4bc96337bef8c1c5d9ebd2476c66df6"
+  }
+ },
+ "test": {
+  "x": {
+   "shape": [
+    5000,
+    80,
+    2
+   ],
+   "dtype": "float32",
+   "sha256": "6f4741cb26ea39827cda3ba47b8793a2824ed33bab79190fc243abfde54e3850"
+  },
+  "inits": {
+   "shape": [
+    5000,
+    2
+   ],
+   "dtype": "float32",
+   "sha256": "96a6312e2ee944eac6e05bb88149a2503f714489eeb99b7eb9d0a4b7ed0ac29e"
+  },
+  "param": {
+   "shape": [
+    5000,
+    4
+   ],
+   "dtype": "float32",
+   "sha256": "7b20de6e1b15d08efacf0be15df6e1b46bcb5ae9c4043289373fefd32853583b"
+  },
+  "label": {
+   "shape": [
+    5000,
+    1
+   ],
+   "dtype": "float64",
+   "sha256": "b9dc2fc508bf13e43e49fa59022b5734a4bc96337bef8c1c5d9ebd2476c66df6"
+  }
+ }
+}

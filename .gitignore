@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+# generated data (each system's gen_data/make_data.sh) and evaluation arrays (written by the run scripts)
+pendulum/data/
+advection_diffusion/data/
+double_pendulum/data/
+real_double_pendulum/data/
+*.npz
+# your own training runs (checkpoints and logs)
+pendulum/runs/
+advection_diffusion/runs/
+double_pendulum/runs/
+real_double_pendulum/runs/
+# figures written by scripts/plot_trajectories.py
+*/outputs/figures/

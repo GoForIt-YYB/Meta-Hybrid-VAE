@@ -1,0 +1,12 @@
+{
+ "model": "aphynity",
+ "seed": 1000,
+ "ckpt": "checkpoints/aphynity_s1000.pt",
+ "data": "data/data_test.pt",
+ "n": 5000,
+ "zp_mse": 0.666140350829882,
+ "weak_mcc": 0.6514739720334478,
+ "strong_mcc": 0.6396154354235646,
+ "rec_mse": 0.03668413849485869,
+ "pred_mse": 6.670834640237419
+}
